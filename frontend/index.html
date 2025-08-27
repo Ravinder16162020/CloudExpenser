@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Cloud Expense Tracker</title>
+  <!-- Link to external CSS file -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Cloud Expense Tracker</h1>
+
+    <form id="expenseForm">
+      <label for="userId">User ID:</label>
+      <input type="text" id="userId" required autocomplete="off" />
+
+      <label for="amount">Amount (INR):</label>
+      <input type="number" id="amount" step="0.01" required />
+
+      <label for="category">Category:</label>
+      <select id="category" required>
+        <option value="Compute">Compute</option>
+        <option value="Storage">Storage</option>
+        <option value="Networking">Networking</option>
+        <option value="Other">Other</option>
+      </select>
+
+      <label for="description">Description:</label>
+      <textarea id="description" rows="2" required></textarea>
+
+      <button type="submit">Add Expense</button>
+    </form>
+
+    <h2>Expenses</h2>
+    <button id="loadExpenses">Load Expenses</button>
+    <div id="expenses"></div>
+  </div>
+
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
